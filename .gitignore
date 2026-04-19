@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.nvimlog
+
+# Lua
+*.luac
+luac.out
+
+# Backups / temp
+*.bak
+*.tmp
+*.orig
+
+# WoW SavedVariables (if ever copied in)
+*.lua.bak
+WTF/
